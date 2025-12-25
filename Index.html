@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber Shop</title>
+    <link rel="stylesheet" href = "Index.css">
+    <link rel="stylesheet" href="img">
+    <script src="https://cdn.jsdelivr.net/npm/smooth-scroll@16.1.3/dist/smooth-scroll.polyfills.min.js"></script>
+</head>
+<body>
+
+
+
+    <section id="banner">
+        <img src="img/logo.png" alt="logo" class="logo">
+        <div class="banner-text">
+            <h1>Premeium Cutz</h1>
+            <p>Cut is so good you want to come back every week</p>
+            <div class="banner-btn">
+                <a href=""><span></span>Find Out</a>
+                <a href=""><span></span>Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="SidNav">
+        <nav>
+            <ul>
+                <li><a href="#banner">HEM</a></li>
+                <li><a href="#features">EGENSKAPER</a></li>
+                <li><a href="#services">TJÄNSTER</a></li>
+                <li><a href="#textimonial">OMDÖMEN</a></li>
+                <li><a href="#footer">OM OSS</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="manu-Btn">
+        <img src="img/menu.png" alt="">
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <script>
+        var manuBtn = document.getElementById('manu-Btn')
+        var SidNav = document.getElementById('SidNav')
+        var menu = document.getElementById('menu')
+
+        SidNav.style.right = "-250px";
+        manuBtn.onclick = function(){
+            if (SidNav.style.right == "-250px"){
+                SidNav.style.right = "0";
+                menu.src = "img/menu.png";
+            }
+            else{
+                SidNav.style.right = "-250px";
+                menu.src = "img/menu.png";
+            }
+        }
+    </script>
+</body>
+</html>
